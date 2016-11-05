@@ -1,0 +1,1 @@
+Enter a valid URL into the text box. The URL should be formatted similar to: google.com
